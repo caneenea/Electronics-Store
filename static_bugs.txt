@@ -1,0 +1,6 @@
+src/main/java/View/Buttons.java:
+- [SpotBugs] Line 42: Possible null pointer dereference
+- [SpotBugs] Line 88: Unused field may be removed
+
+src/main/java/View/LoginPage.java:
+- [SpotBugs] Line 31: Method ignores return value
